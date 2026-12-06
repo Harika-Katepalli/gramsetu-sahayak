@@ -1,4 +1,13 @@
-# AI-Powered Multilingual Digital Literacy Assistant for Rural Communities
+# GramSetu Sahayak  -  AI-Powered Multilingual Digital Literacy Assistant for Rural Communities
+
+> **Live Prototype Demo:** **[Launch GramSetu Sahayak](https://gramsetu-sahayak.vercel.app)**  
+> *(Note: Hosted on a free cloud instance—please allow ~30–50 seconds on the very first request for the backend server to wake up.)*
+
+**III B.Tech I Semester — Community Service Project (Batch B5)**  
+**Guide:** G. Sirisha | **Team:**  K. Harika (`24BQ1A1288`), M. Manogna (`24BQ1A12A5`), M. Anjura (`24BQ1A12A6`), Md. Fathima (`24BQ1A12B4`)
+
+---
+
 
 III B.Tech Community Service Project prototype (**GramSetu Sahayak**) — a mobile-first, multilingual (**English**, **తెలుగు**, **हिंदी**) digital literacy assistant, safe practice sandbox, and cyber-fraud detector built for first-time smartphone users.
 
