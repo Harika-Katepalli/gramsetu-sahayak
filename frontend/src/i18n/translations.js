@@ -7,7 +7,7 @@ export const UI_TEXT = {
     appTitle: "GramSetu Sahayak",
     appSubtitle: "Rural Digital Literacy Assistant",
     aiModeGemini: "Live Gemini AI",
-    aiModeFallback: "Smart Offline Mode",
+    aiModeFallback: "Built-in Knowledge Mode",
     nav: {
       ask: "Ask",
       learn: "Learn",
@@ -125,7 +125,7 @@ export const UI_TEXT = {
     appTitle: "గ్రామసేతు సహాయక్",
     appSubtitle: "గ్రామీణ డిజిటల్ అక్షరాస్యత సహాయకుడు",
     aiModeGemini: "లైవ్ జెమిని AI",
-    aiModeFallback: "స్మార్ట్ ఆఫ్‌లైన్ మోడ్",
+    aiModeFallback: "అంతర్నిర్మిత జ్ఞాన మోడ్",
     nav: {
       ask: "అడగండి",
       learn: "నేర్చుకోండి",
@@ -243,7 +243,7 @@ export const UI_TEXT = {
     appTitle: "ग्रामसेतु सहायक",
     appSubtitle: "ग्रामीण डिजिटल साक्षरता सहायक",
     aiModeGemini: "लाइव जेमिनी AI",
-    aiModeFallback: "स्मार्ट ऑफ़लाइन मोड",
+    aiModeFallback: "इनबिल्ट नॉलेज मोड",
     nav: {
       ask: "पूछें",
       learn: "सीखें",

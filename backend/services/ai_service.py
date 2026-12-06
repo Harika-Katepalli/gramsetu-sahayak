@@ -283,7 +283,7 @@ def ask_assistant(question: str, language: str) -> Dict[str, str]:
             gemini_result = _ask_gemini(clean_question, lang)
             return {**gemini_result, "source": "gemini", "language": lang}
         except Exception as exc:  # noqa: BLE001
-            logger.warning("Gemini API failed; falling back to smart offline mode: %s", exc)
+            logger.warning("Gemini API failed; falling back to Built-in Knowledge Mode: %s", exc)
 
     fallback = _match_fallback_topic(clean_question, lang)
     return {**fallback, "source": "smart_fallback", "language": lang}
